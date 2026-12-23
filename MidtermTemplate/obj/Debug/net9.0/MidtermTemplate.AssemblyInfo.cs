@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MidtermTemplate")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20f75aa8428b134460b514e39933b5f9bb5ad37d")]
 [assembly: System.Reflection.AssemblyProductAttribute("MidtermTemplate")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MidtermTemplate")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
