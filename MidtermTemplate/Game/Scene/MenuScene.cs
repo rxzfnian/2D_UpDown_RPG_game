@@ -10,7 +10,7 @@ namespace MidtermTemplate
         private const string GameTitle = "HOLLOW VILLAGE";
         private const string GameSubtitle = "A Top-Down Mystery RPG";
 
-        private static readonly string[] MenuOptions = { "NEW GAME", "LOAD GAME", "QUIT" };
+        private static readonly string[] MenuOptions = { "NEW GAME", "LOAD GAME", "SCREEN SIZE", "QUIT" };
 
         private SpriteFont font;
         private int selectedOption;
@@ -88,6 +88,9 @@ namespace MidtermTemplate
                     break;
                 }
                 case 2:
+                    GameDisplay.ChangeScale(1);
+                    break;
+                case 3:
                     Game1.RequestQuit();
                     break;
             }
@@ -96,7 +99,7 @@ namespace MidtermTemplate
         private static Rectangle GetPanelRect()
         {
             const int width = 560;
-            const int height = 430;
+            const int height = 480;
             return new Rectangle(
                 (Game1.ScreenSize.X - width) / 2,
                 (Game1.ScreenSize.Y - height) / 2,
@@ -106,7 +109,7 @@ namespace MidtermTemplate
 
         private static Rectangle GetRowRect(Rectangle panel, int index)
         {
-            return new Rectangle(panel.X + 95, panel.Y + 186 + index * 50, panel.Width - 190, 38);
+            return new Rectangle(panel.X + 95, panel.Y + 170 + index * 50, panel.Width - 190, 38);
         }
 
         public override void Draw(SpriteBatch spriteBatch)
@@ -157,6 +160,8 @@ namespace MidtermTemplate
                     isHighlighted ? textLight : textMuted, isHighlighted ? 2 : 1);
 
                 string labelText = isDisabledLoad ? "LOAD GAME (No Save)" : MenuOptions[i];
+                if (i == 2)
+                    labelText = $"SCREEN SIZE: {GameDisplay.ScaleLabel}";
                 string label = (isSelected ? "> " : "  ") + labelText;
                 Color labelColor = isDisabledLoad
                     ? (isHighlighted ? textMuted : new Color(72, 118, 92))
@@ -174,7 +179,7 @@ namespace MidtermTemplate
                     new Vector2(panel.Center.X - statusSize.X / 2f, panel.Bottom - 62), accentGold);
             }
 
-            const string footer = "[W/S] Select   [Enter / Click] Confirm";
+            const string footer = "[W/S] Select   [Enter / Click] Confirm   [+/-] Resize";
             Vector2 footerSize = font.MeasureString(footer);
             AssetManager.DrawShadowedString(spriteBatch, font, footer,
                 new Vector2(panel.Center.X - footerSize.X / 2f, panel.Bottom - 34), textMuted);

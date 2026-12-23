@@ -43,6 +43,11 @@ namespace MidtermTemplate
         public void Update(GameTime gameTime)
         {
             Input.Update();
+            if (Input.IsKeyPressed(InputEvent.IncreaseSize))
+                GameDisplay.ChangeScale(1);
+            else if (Input.IsKeyPressed(InputEvent.DecreaseSize))
+                GameDisplay.ChangeScale(-1);
+
             if (currentScene is GameLevelScene clockedLevel && !clockedLevel.IsGameOver &&
                 !clockedLevel.IsSaveLoadMenuOpen && Services.DialogueSystem?.IsOpen != true)
             {

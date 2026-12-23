@@ -1376,6 +1376,11 @@ namespace MidtermTemplate
         private void CaptureScreen(SpriteBatch spriteBatch, RenderTarget2D target)
         {
             GraphicsDevice graphicsDevice = spriteBatch.GraphicsDevice;
+            RenderTarget2D previousTarget = null;
+            RenderTargetBinding[] previousBindings = graphicsDevice.GetRenderTargets();
+            if (previousBindings.Length > 0)
+                previousTarget = previousBindings[0].RenderTarget as RenderTarget2D;
+
             graphicsDevice.SetRenderTarget(target);
             graphicsDevice.Clear(Color.CornflowerBlue);
 
@@ -1383,7 +1388,7 @@ namespace MidtermTemplate
             base.Draw(spriteBatch);
             spriteBatch.End();
 
-            graphicsDevice.SetRenderTarget(null);
+            graphicsDevice.SetRenderTarget(previousTarget);
         }
 
         private void LoadScreen(string fileName, Vector2? playerPosition = null)

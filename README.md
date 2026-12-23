@@ -29,6 +29,7 @@ Watch the gameplay demo: [gameplay_demo](./gameplay_demo.mp4)
 - **Multiple endings**, including a hidden true ending unlocked through story progression.
 - **Save/load system** with progress persisted as JSON.
 - **Pause and save menu** with resume, save, load, title menu, and quit options.
+- **Adjustable display scale** from 100% to 200%, with the default set to 125% for easier viewing.
 - **Pixel-art presentation** with custom characters, environments, UI panels, and animated player movement.
 
 ## Controls
@@ -40,9 +41,13 @@ Watch the gameplay demo: [gameplay_demo](./gameplay_demo.mp4)
 | Confirm menu option | `Enter` or `Space` |
 | Select menu option | `W` / `S` or Up / Down |
 | Open pause / save menu | `Esc` or `Tab` |
+| Increase display size | `+` |
+| Decrease display size | `-` |
 | Attack / kill character in front | `K` |
 | Select dialogue choice | `W` / `S` |
 | Choose dialogue option | `Enter`, `Space`, or mouse click |
+
+You can also change the display scale from **SCREEN SIZE** on the title screen. The game uses pixel-perfect scaling so the map, UI, and sprites grow together without blurring.
 
 ## Tech Stack
 

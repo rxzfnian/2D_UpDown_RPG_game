@@ -16,7 +16,9 @@ namespace MidtermTemplate
         Space,
         Kill,
         Tab,
-        Escape
+        Escape,
+        IncreaseSize,
+        DecreaseSize
     }
 
     public enum MouseButton
@@ -41,10 +43,14 @@ namespace MidtermTemplate
             { InputEvent.Space, new List<Keys> { Keys.Space } },
             { InputEvent.Kill, new List<Keys> { Keys.K } },
             { InputEvent.Tab, new List<Keys> { Keys.Tab } },
-            { InputEvent.Escape, new List<Keys> { Keys.Escape } }
+            { InputEvent.Escape, new List<Keys> { Keys.Escape } },
+            { InputEvent.IncreaseSize, new List<Keys> { Keys.OemPlus, Keys.Add } },
+            { InputEvent.DecreaseSize, new List<Keys> { Keys.OemMinus, Keys.Subtract } }
         };
 
-        public static Vector2 MousePosition => new Vector2(currentMouse.X, currentMouse.Y);
+        public static Vector2 MousePosition => new Vector2(
+            GameDisplay.LogicalMouseX(currentMouse.X, Game1.GameWindowWidth),
+            GameDisplay.LogicalMouseY(currentMouse.Y, Game1.GameWindowHeight));
 
         public static void Update()
         {

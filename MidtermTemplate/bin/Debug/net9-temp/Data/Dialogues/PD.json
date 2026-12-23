@@ -1,0 +1,91 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "PLAYER",
+      "text": "\nA body lies on MY bed?!\nWhat's going on here?",
+      "branches": [
+        {
+          "requiresFlags": [ "body_searched" ],
+          "next": "already_searched"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Search the body",
+          "next": "searched",
+          "setFlags": [ "body_searched" ]
+        },
+        {
+          "text": "Step away",
+          "next": "step_away"
+        }
+      ]
+    },
+    "already_searched": {
+      "speaker": "PLAYER",
+      "text": "You have already searched the body.",
+      "choices": []
+    },
+    "searched": {
+      "speaker": "PLAYER",
+      "text": "\nYou look over the body and see that it is a man in his 30s.\n He looks suffering, and absolutely, he died.",
+      "next": "s_2"
+    },
+    "s_2": {
+      "speaker": "PLAYER",
+      "text": "\nThere's no reason a man die on my bed, and I have no conscious of this.\nWait...\nWhat did I do yesterday?",
+      "next": "s_4"
+
+    },
+    "s_4": {
+      "speaker": "PLAYER",
+      "text": "\nAhhh, It seems like I lost some of my memory.\nI'm an artist anyway.\nAnd I just came here for getting some inspiration.",
+      "next": "s_5"
+    },
+    "s_5": {
+      "speaker": "PLAYER",
+      "text": "\nHowever, will I be the one how killed him?",
+      "next": "s_6"
+    },
+    "s_6": {
+      "speaker": "PLAYER",
+      "text": "\nWhat should I do next?",
+      "choices": [
+        {
+          "text": "Ask the host",
+          "setMission": "Ask the host about the body."
+        },
+        {
+          "text": "Move the body away",
+          "next": "hide_body"
+        }
+      ]
+    },
+    "hide_body": {
+      "speaker": "",
+      "text": "You begin moving the body.",
+      "next": "hb_2"
+    },
+    "hb_2": {
+      "speaker": "",
+      "text": "You try your best to drag the body, but the body doesn't move at all.",
+      "next": "hb_4"
+    },
+    "hb_4": {
+      "speaker": "PLAYER",
+      "text": "\nThe body doesn't move even a centimeter.\nWhy all these wierd things happen to me?",
+      "next": "hb_5"
+    },
+    "hb_5": {
+      "speaker": "PLAYER",
+      "text": "\nWell, maybe I can just leave it here.\nI hope my host won't come in.",
+      "choices": []
+    },
+    "step_away": {
+      "speaker": "PLAYER",
+      "text": "No, It can't be me who killed him.",
+      "choices": []
+    }
+  }
+}
