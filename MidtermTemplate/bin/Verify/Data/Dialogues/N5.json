@@ -1,0 +1,10 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "N5",
+      "text": "",
+      "choices": []
+    }
+  }
+}

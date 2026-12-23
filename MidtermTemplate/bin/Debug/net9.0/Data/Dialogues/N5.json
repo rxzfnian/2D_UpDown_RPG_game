@@ -1,0 +1,54 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "PLAYER",
+      "text": "Good afternoon, Father. Could I ask you something?",
+      "next": "ignored"
+    },
+    "ignored": {
+      "speaker": "PLAYER",
+      "text": "He doesn't look up or react at all. It's as if he can't see or hear me.",
+      "branches": [
+        { "requiresFlags": ["true_ending_unlocked"], "next": "priest_reply" }
+      ],
+      "choices": []
+    },
+    "priest_reply": {
+      "speaker": "N5",
+      "text": "You look troubled. What happened?",
+      "next": "player_surprised"
+    },
+    "player_surprised": {
+      "speaker": "PLAYER",
+      "text": "Wait... you can actually hear me?! How is that possible?",
+      "next": "invitation"
+    },
+    "invitation": {
+      "speaker": "N5",
+      "text": "This square is too public. Come to my home, and we can speak in private.",
+      "choices": [
+        {
+          "text": "Accept the invitation.",
+          "next": "accepted",
+          "setFlags": ["n5_moved_to_priest_house"],
+          "setMission": "Visit the priest's house."
+        },
+        {
+          "text": "Not yet.",
+          "next": "leave"
+        }
+      ]
+    },
+    "accepted": {
+      "speaker": "PLAYER",
+      "text": "All right. I will come by.",
+      "choices": []
+    },
+    "leave": {
+      "speaker": "PLAYER",
+      "text": "I should think about it first.",
+      "choices": []
+    }
+  }
+}

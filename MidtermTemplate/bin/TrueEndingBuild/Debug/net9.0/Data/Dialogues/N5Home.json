@@ -1,0 +1,25 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "N5",
+      "text": "You have seen enough to deserve the truth. This village is not the world you think it is.",
+      "choices": [
+        { "text": "Tell me what this place is.", "next": "truth" },
+        { "text": "Tell me what happened to me.", "next": "truth" }
+      ]
+    },
+    "truth": {
+      "speaker": "N5",
+      "text": "The village is a place inside a creature that feeds on the dead. When people die here, their spirits wake in its belly, in a copy of the town. The living cannot see you. You are one of the dead. The blank spaces in your memory are the creature slowly digesting you. When it finishes, you will become as numb as the others.",
+      "next": "ending"
+    },
+    "ending": {
+      "speaker": "PLAYER",
+      "text": "The truth had been revealed, but nothing could be undone.",
+      "choices": [
+        { "text": "...", "setFlags": ["true_ending_revealed"] }
+      ]
+    }
+  }
+}

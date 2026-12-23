@@ -1,0 +1,25 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "N5",
+      "text": "I have seen you suffering inside this endless cycle. Your persistence has moved me. Let me tell you the truth.",
+      "next": "truth_1"
+    },
+    "truth_1": {
+      "speaker": "N5",
+      "text": "This village is not the real world. We are living inside the belly of a massive creature that feeds on ghosts.",
+      "next": "truth_2"
+    },
+    "truth_2": {
+      "speaker": "N5",
+      "text": "When people die here, their spirits wake inside its stomach in a copy of the town. The living cannot see you because you are already dead. The gaps in your memory are it slowly digesting you.",
+      "next": "ending"
+    },
+    "ending": {
+      "speaker": "PLAYER",
+      "text": "The truth had been revealed, but nothing could be undone.",
+      "setFlags": ["true_ending_revealed"]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+I started by creating a MidtermTemplate that included many of the classes and founctions I had wrote in previous assignments. This gave me a foundation to build on instead of starting from scratch. I then used the template as a starting point for my Zelda clone, removing useless parts and adding new features based on the project requirements.
+
+I developed the game just following the instrctions, starting with the basic requirements for a C grade and gradually adding more features to reach the B then to A then to S. And I thougnt it's all my process...

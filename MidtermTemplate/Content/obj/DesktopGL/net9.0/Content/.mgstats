@@ -1,0 +1,22 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/aATK.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/aATK.xnb","TextureProcessor","Texture2DContent",1892,7189,0.1342449
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/Cave.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/cave.xnb","TextureProcessor","Texture2DContent",2311,237653,0.0297048
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/dATK.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/dATK.xnb","TextureProcessor","Texture2DContent",1921,8277,0.0090222
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/E1.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/E1.xnb","TextureProcessor","Texture2DContent",374,2133,0.007771
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/E2.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/E2.xnb","TextureProcessor","Texture2DContent",766,8277,0.0070063
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/GameOver.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/end.xnb","TextureProcessor","Texture2DContent",970,237653,0.018686
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/InventoryOverlay.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/top.xnb","TextureProcessor","Texture2DContent",766,57429,0.0152967
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/OverworldAtlas.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/scenes.xnb","TextureProcessor","Texture2DContent",16853,1253461,0.0381516
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/sATK.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/sATK.xnb","TextureProcessor","Texture2DContent",2384,7253,0.00664
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/Sword.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/Sword.xnb","TextureProcessor","Texture2DContent",156,1109,0.0095492
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/walk.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/walk.xnb","TextureProcessor","Texture2DContent",2243,8277,0.007438
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/../ZeldaAssets/wATK.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/wATK.xnb","TextureProcessor","Texture2DContent",1872,7509,0.0057671
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/D.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/D.xnb","TextureProcessor","Texture2DContent",715,4673,0.0066725
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/File.spritefont","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/File.xnb","FontDescriptionProcessor","SpriteFontContent",1999,21530,0.1045744
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/N1.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/N1.xnb","TextureProcessor","Texture2DContent",745,7765,0.0078355
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/N2.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/N2.xnb","TextureProcessor","Texture2DContent",1104,5789,0.0072811
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/N3.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/N3.xnb","TextureProcessor","Texture2DContent",1239,5485,0.0070802
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/N4.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/N4.xnb","TextureProcessor","Texture2DContent",995,5125,0.005766
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/N5.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/N5.xnb","TextureProcessor","Texture2DContent",1092,4693,0.0065193
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/P.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/P.xnb","TextureProcessor","Texture2DContent",549,5365,0.0087192
+"G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/PD.png","G:/SeriaFan_FinalProj-main/MidtermTemplate/Content/bin/DesktopGL/Content/PD.xnb","TextureProcessor","Texture2DContent",1074,10293,0.0070684

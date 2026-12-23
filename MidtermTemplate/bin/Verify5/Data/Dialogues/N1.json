@@ -1,0 +1,29 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "N1",
+      "text": "1",
+      "choices": [
+        {
+          "text": "2",
+          "next": "choice2"
+        },
+        {
+          "text": "3",
+          "next": "choice3"
+        }
+      ]
+    },
+    "choice2": {
+      "speaker": "N1",
+      "text": "2",
+      "choices": []
+    },
+    "choice3": {
+      "speaker": "N1",
+      "text": "3",
+      "choices": []
+    }
+  }
+}

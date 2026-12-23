@@ -1,0 +1,54 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "PLAYER",
+      "text": "Good afternoon, Father. Could I ask you something?",
+      "next": "priest_reply"
+    },
+    "priest_reply": {
+      "speaker": "N5",
+      "text": "You look troubled. What happened?",
+      "choices": [
+        {
+          "text": "Tell him about the body.",
+          "next": "invitation"
+        },
+        {
+          "text": "Tell him about your missing memories.",
+          "next": "invitation"
+        },
+        {
+          "text": "Say that you are not ready to talk.",
+          "next": "leave"
+        }
+      ]
+    },
+    "invitation": {
+      "speaker": "N5",
+      "text": "This square is too public. Come to my home, and we can speak in private.",
+      "choices": [
+        {
+          "text": "Accept the invitation.",
+          "next": "accepted",
+          "setFlags": ["n5_moved_to_priest_house"],
+          "setMission": "Visit the priest's house."
+        },
+        {
+          "text": "Not yet.",
+          "next": "leave"
+        }
+      ]
+    },
+    "accepted": {
+      "speaker": "PLAYER",
+      "text": "All right. I will come by.",
+      "choices": []
+    },
+    "leave": {
+      "speaker": "PLAYER",
+      "text": "I should think about it first.",
+      "choices": []
+    }
+  }
+}

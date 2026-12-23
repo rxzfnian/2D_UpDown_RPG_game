@@ -1,0 +1,19 @@
+{
+  "startNode": "warning",
+  "nodes": {
+    "warning": {
+      "speaker": "PLAYER",
+      "text": "I feel something dangerous ahead. Should I really go?",
+      "choices": [
+        {
+          "text": "Go on.",
+          "setFlags": ["edge_go"]
+        },
+        {
+          "text": "Stay here.",
+          "setFlags": ["edge_stay"]
+        }
+      ]
+    }
+  }
+}

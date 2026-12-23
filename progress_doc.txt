@@ -1,0 +1,9 @@
+My game is a 2D top-down RPG. The game takes place in a mysterious village where the player gradually discovers that the village is not what it appears to be. The main character is a ghost who has lost most of their memories and initially does not realize that he is dead. As the player explores the village, they will encounter different NPCs, discover clues, and gradually uncover the truth behind the world.
+
+During the development process, I first focused on building the basic story of the game and then begin coding with my midterm project. I added a dialogue system and storytelling logic to run the game. Then I began to write the text and find appropriate assets for UI.
+
+One challenge during development was the ghost duplication system. When a ghost is killed, it produces two new ghost NPCs. The spawn of the ghost is not exactly what I want even till I finish my project.
+
+I also realized that I had overestimated what I could accomplish. At the beginning, I had a complete story and a clear idea of how everything would work. However, what I actually managed to build was probably only about 30% of what I had imagined. Through this experience, I learned that making a game is not just about coding. In fact, coding might only account for half of the work. Designing maps, creating characters, writing dialogue, finding assets, and connecting all these elements into a complete experience also require a lot of time and effort.
+
+PS: I put the whole game's worldbuilding and background story in the story.docx file for reference.

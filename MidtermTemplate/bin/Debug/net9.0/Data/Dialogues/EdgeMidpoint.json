@@ -1,0 +1,10 @@
+{
+  "startNode": "warning",
+  "nodes": {
+    "warning": {
+      "speaker": "PLAYER",
+      "text": "I am becoming transparent. Maybe I should go back.",
+      "choices": []
+    }
+  }
+}

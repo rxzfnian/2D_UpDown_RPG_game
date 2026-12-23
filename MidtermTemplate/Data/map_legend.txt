@@ -1,0 +1,29 @@
+MAP LEGEND (16x11 per file)
+
+[Terrain]
+.   -> grass1.png
+g   -> grass2.png
+h   -> grass3.png
+j   -> grass4.png
++   -> road.png
+r   -> road1.png - road5.png
+B   -> bridge.png
+T   -> tree.png
+~   -> river.png / river2.png
+u   -> river3.png
+v   -> river4.png
+s   -> bedside.png
+#   -> wall (solid)
+=   -> cave floor
+
+[Entities]
+P   -> Player spawn (level1 / underground only)
+1   -> N1
+2   -> N2
+3   -> N3
+4   -> N4
+5   -> N5
+D   -> Corpse
+W   -> WeaponPickup
+C   -> Cave entrance
+X   -> Cave exit

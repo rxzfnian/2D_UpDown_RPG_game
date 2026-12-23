@@ -1,0 +1,10 @@
+{
+  "startNode": "warning",
+  "nodes": {
+    "warning": {
+      "speaker": "PLAYER",
+      "text": "The village edge is close.\nI can feel myself turning transparent.",
+      "choices": []
+    }
+  }
+}

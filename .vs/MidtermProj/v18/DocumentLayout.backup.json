@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Game\\Scene\\GameLevelScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Game\\Scene\\GameLevelScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N4.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Data\\Dialogues\\N4.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\PD.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Data\\Dialogues\\PD.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N5.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Data\\Dialogues\\N5.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N2.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Data\\Dialogues\\N2.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MidtermTemplate\\Data\\Dialogues\\N1.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameLevelScene.cs",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Game\\Scene\\GameLevelScene.cs",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Game\\Scene\\GameLevelScene.cs",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Game\\Scene\\GameLevelScene.cs",
+              "RelativeToolTip": "MidtermTemplate\\Game\\Scene\\GameLevelScene.cs",
+              "ViewState": "AgIAAJUCAAAAAAAAAAAkwJMCAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T03:34:44.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "N4.json",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N4.json",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Data\\Dialogues\\N4.json",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N4.json",
+              "RelativeToolTip": "MidtermTemplate\\Data\\Dialogues\\N4.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T06:25:49.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "N5.json",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N5.json",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Data\\Dialogues\\N5.json",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N5.json",
+              "RelativeToolTip": "MidtermTemplate\\Data\\Dialogues\\N5.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T03:40:16.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PD.json",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\PD.json",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Data\\Dialogues\\PD.json",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\PD.json",
+              "RelativeToolTip": "MidtermTemplate\\Data\\Dialogues\\PD.json",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T02:36:01.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "N1.json",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N1.json",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Data\\Dialogues\\N1.json",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N1.json",
+              "RelativeToolTip": "MidtermTemplate\\Data\\Dialogues\\N1.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T02:49:49.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "N2.json",
+              "DocumentMoniker": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N2.json",
+              "RelativeDocumentMoniker": "MidtermTemplate\\Data\\Dialogues\\N2.json",
+              "ToolTip": "D:\\26Fall_Intro to game programming\\finalproj\\MidtermProj\\MidtermTemplate\\Data\\Dialogues\\N2.json",
+              "RelativeToolTip": "MidtermTemplate\\Data\\Dialogues\\N2.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T02:49:44.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

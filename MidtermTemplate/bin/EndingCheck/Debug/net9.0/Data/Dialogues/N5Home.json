@@ -1,0 +1,38 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "N5",
+      "text": "You came. I thought I heard someone calling to me in the square.",
+      "choices": [
+        {
+          "text": "Ask how he could hear you.",
+          "next": "hearing"
+        },
+        {
+          "text": "Tell him about the body and your missing memories.",
+          "next": "body"
+        },
+        {
+          "text": "Ask why he invited you here.",
+          "next": "invitation_reason"
+        }
+      ]
+    },
+    "hearing": {
+      "speaker": "N5",
+      "text": "Most people hear only what they expect to hear. I have learned to listen for what is missing.",
+      "choices": []
+    },
+    "body": {
+      "speaker": "N5",
+      "text": "A dead man in your room, and a blank space where your memories should be. Tell me everything you can remember.",
+      "choices": []
+    },
+    "invitation_reason": {
+      "speaker": "N5",
+      "text": "You sounded lost. I thought we might speak more freely here.",
+      "choices": []
+    }
+  }
+}

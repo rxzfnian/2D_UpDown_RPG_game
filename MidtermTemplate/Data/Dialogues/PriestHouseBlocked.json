@@ -1,0 +1,10 @@
+{
+  "startNode": "blocked",
+  "nodes": {
+    "blocked": {
+      "speaker": "PLAYER",
+      "text": "This is the priest's house. Better not enter now.",
+      "choices": []
+    }
+  }
+}

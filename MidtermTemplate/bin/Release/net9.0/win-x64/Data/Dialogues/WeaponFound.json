@@ -1,0 +1,10 @@
+{
+  "startNode": "found",
+  "nodes": {
+    "found": {
+      "speaker": "PLAYER",
+      "text": "A weapon. I can use K to defend myself now.",
+      "choices": []
+    }
+  }
+}

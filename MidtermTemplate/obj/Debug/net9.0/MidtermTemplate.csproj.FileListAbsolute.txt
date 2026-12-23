@@ -1,0 +1,1254 @@
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\mgcb.tool.restore
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.AssemblyReference.cache
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.GeneratedMSBuildEditorConfig.editorconfig
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfoInputs.cache
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfo.cs
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.CoreCompileInputs.cache
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermT.5A861CEF.Up2Date
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\refint\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.genruntimeconfig.cache
+D:\26Fall_Intro to game programming\MidtermTemplate\obj\Debug\net9.0\ref\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\MidtermTemplate\bin\Debug\net9.0\Content\File.xnb
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level0.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\File.xnb
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level1.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level2.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level3.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level4.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level5.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\underground.txt
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.exe
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.deps.json
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.pdb
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MonoGame.Framework.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NVorbis.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\mgcb.tool.restore
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.AssemblyReference.cache
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.GeneratedMSBuildEditorConfig.editorconfig
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfoInputs.cache
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfo.cs
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.CoreCompileInputs.cache
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.sourcelink.json
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermT.5A861CEF.Up2Date
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\refint\MidtermTemplate.dll
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.pdb
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.genruntimeconfig.cache
+d:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\obj\Debug\net9.0\ref\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\wATK.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\aATK.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\cave.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\dATK.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\E1.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\E2.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\end.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\File.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\sATK.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\scenes.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\Sword.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\top.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\walk.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Content\wATK.xnb
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level0.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level1.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level2.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level3.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level4.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\level5.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\Data\underground.txt
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\MidtermTemplate.deps.json
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\MidtermTemplate.runtimeconfig.json
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\MidtermTemplate.dll
+C:\Users\woyao\AppData\Local\Temp\MidtermTemplate-build\MidtermTemplate.pdb
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\mgcb.tool.restore
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.dll
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\refint\MidtermTemplate.dll
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.pdb
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.AssemblyReference.cache
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.GeneratedMSBuildEditorConfig.editorconfig
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfoInputs.cache
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfo.cs
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.CoreCompileInputs.cache
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.sourcelink.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\aATK.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\cave.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\dATK.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E1.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E2.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\end.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\File.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\sATK.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\scenes.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\Sword.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\top.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\walk.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\wATK.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level0.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level1.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level2.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level3.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level4.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level5.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\underground.txt
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.exe
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.deps.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.pdb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MonoGame.Framework.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NVorbis.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermT.5A861CEF.Up2Date
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.genruntimeconfig.cache
+G:\MidtermProj\MidtermTemplate\obj\Debug\net9.0\ref\MidtermTemplate.dll
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\D.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N1.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N2.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N3.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N4.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N5.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\P.xnb
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N1.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N2.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N3.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N4.json
+G:\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\mgcb.tool.restore
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\refint\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.AssemblyReference.cache
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.GeneratedMSBuildEditorConfig.editorconfig
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfoInputs.cache
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfo.cs
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.CoreCompileInputs.cache
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.sourcelink.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermT.5A861CEF.Up2Date
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.genruntimeconfig.cache
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\obj\Debug\net9.0\ref\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify2\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify3\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify4\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify5\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Verify6\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\SaveLoadCheck\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EndingCheck\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgePromptCheck\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\Dialogues\WeaponFound.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\AccessWeaponCheck\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\WeaponFound.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\Dialogues\WeaponFound.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\WeaponPickupFix\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\Dialogues\WeaponFound.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\TrueEndingBuild\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\aATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\cave.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\D.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\dATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\E1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\E2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\end.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\File.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\N1.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\N2.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\N3.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\N4.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\N5.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\P.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\PD.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\sATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\scenes.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\Sword.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\top.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\walk.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Content\wATK.xnb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N1.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N2.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N3.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N4.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N5.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\N5Home.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\PD.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\Dialogues\WeaponFound.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\edge_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\edge_middle.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\edge_upper.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level0.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level1.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level3.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level4.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\level5.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\priest_house.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\river_lower.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\street.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\street2.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\temple.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\Data\underground.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MidtermTemplate.exe
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MidtermTemplate.deps.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MidtermTemplate.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MidtermTemplate.pdb
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\MonoGame.Framework.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\NVorbis.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\win-x64\native\openal.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\EdgeEscapeFix\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\Data\map_legend.txt
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\bed.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\bedside.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\box.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\bridge.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass1.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass2.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass3.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass4.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\homeground1.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\homeground2.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\Host.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\Host_NB.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\house.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\OldMan.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\OldMan_2_NB.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\Player.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\river.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\river2.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\river3.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\river4.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road1.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road2.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road3.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road4.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\road5.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\tree.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\YoungWoman.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\YoungWoman_NB.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\Young_boy.png
+D:\26Fall_Intro to game programming\finalproj\MidtermProj\MidtermTemplate\bin\Debug\net9.0\NewAsset\Young_boy_NB.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\mgcb.tool.restore
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\refint\MidtermTemplate.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.pdb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\EdgeMidpoint.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\EdgeWarning.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N1.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N2.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N3.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N4.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N5.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\N5Home.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\NeedWeapon.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\PD.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\PriestHouseBlocked.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\Dialogues\WeaponFound.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\edge_lower.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\edge_middle.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\edge_upper.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level0.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level1.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level2.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level3.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level4.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\level5.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\map_legend.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\priest_house.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\river_lower.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\street.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\street2.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\temple.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Data\underground.txt
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\bed.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\bedside.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\box.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\bridge.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass1.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass2.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass3.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\grass4.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\homeground1.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\homeground2.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\Host.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\Host_NB.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\house.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\OldMan.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\OldMan_2_NB.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\Player.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\river.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\river2.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\river3.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\river4.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road1.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road2.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road3.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road4.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\road5.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\tree.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\YoungWoman.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\YoungWoman_NB.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\Young_boy.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NewAsset\Young_boy_NB.png
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\aATK.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\cave.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\D.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\dATK.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\E1.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\E2.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\end.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\File.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\N1.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\N2.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\N3.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\N4.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\N5.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\P.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\PD.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\sATK.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\scenes.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\Sword.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\top.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\walk.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\Content\wATK.xnb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.exe
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.deps.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.runtimeconfig.json
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MidtermTemplate.pdb
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\MonoGame.Framework.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\NVorbis.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.AssemblyReference.cache
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.GeneratedMSBuildEditorConfig.editorconfig
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfoInputs.cache
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.AssemblyInfo.cs
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.csproj.CoreCompileInputs.cache
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermT.5A861CEF.Up2Date
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\MidtermTemplate.genruntimeconfig.cache
+G:\SeriaFan_FinalProj-main\MidtermTemplate\obj\Debug\net9.0\ref\MidtermTemplate.dll

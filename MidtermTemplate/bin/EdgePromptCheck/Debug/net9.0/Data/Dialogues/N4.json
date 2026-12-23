@@ -1,0 +1,53 @@
+{
+  "startNode": "start",
+  "nodes": {
+    "start": {
+      "speaker": "PLAYER",
+      "text": "Hello. Good morning.",
+      "branches": [
+        {
+          "requiresFlags": ["host_ignored_you"],
+          "next": "already_tried"
+        }
+      ],
+      "next": "wait"
+    },
+    "wait": {
+      "speaker": "PLAYER",
+      "text": "She doesn't look up or answer.",
+      "choices": [
+        {
+          "text": "Tell him about the body.",
+          "next": "no_response",
+          "setFlags": ["host_ignored_you"],
+          "setMission": "Find someone who can hear you."
+        },
+        {
+          "text": "Ask who stayed in the guest room.",
+          "next": "no_response",
+          "setFlags": ["host_ignored_you"],
+          "setMission": "Find someone who can hear you."
+        },
+        {
+          "text": "Leave without speaking.",
+          "next": "leave"
+        }
+      ]
+    },
+    "no_response": {
+      "speaker": "PLAYER",
+      "text": "He doesn't react. He can't see or hear me.",
+      "choices": []
+    },
+    "leave": {
+      "speaker": "PLAYER",
+      "text": "I should keep looking around.",
+      "choices": []
+    },
+    "already_tried": {
+      "speaker": "N4",
+      "text": "I must be tired. The room is quiet.",
+      "choices": []
+    }
+  }
+}

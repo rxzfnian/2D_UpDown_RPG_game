@@ -1,0 +1,10 @@
+{
+  "startNode": "need_weapon",
+  "nodes": {
+    "need_weapon": {
+      "speaker": "PLAYER",
+      "text": "I need a weapon before I can hurt anyone.",
+      "choices": []
+    }
+  }
+}
