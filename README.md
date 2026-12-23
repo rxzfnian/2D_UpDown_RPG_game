@@ -15,7 +15,7 @@ This project focuses on combining gameplay systems with storytelling: data-drive
 
 ## gameplay_demo
 
-Watch the gameplay demo: [gameplay_demo](./SeriaFan_finalProj.mp4)
+Watch the gameplay demo: [gameplay_demo](./gameplay_demo.mp4)
 
 ## Features
 
